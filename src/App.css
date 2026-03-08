@@ -1,0 +1,554 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #111;
+  color: #fff;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* NAVBAR */
+
+.navbar {
+  background-color: #000;
+  color: white;
+  padding: 14px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  margin: 0;
+  color: #00c853;
+  font-size: 1.6rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.nav-links a {
+  color: white;
+  margin-left: 22px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #00c853;
+}
+
+/* CONTENEDOR GENERAL */
+
+.main-content {
+  width: 90%;
+  max-width: 1200px;
+  margin: 40px auto;
+}
+
+/* HERO */
+
+.hero-banner {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.7)),
+    url("/img/hero.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero-banner-small {
+  min-height: 56vh;
+}
+
+.hero-overlay {
+  width: 100%;
+  padding: 40px 20px;
+}
+
+.hero-content {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.hero-content h1 {
+  font-size: 2.6rem;
+  margin-bottom: 15px;
+  line-height: 1.2;
+}
+
+.hero-content p {
+  font-size: 1.05rem;
+  margin-bottom: 22px;
+}
+
+.hero-button {
+  display: inline-block;
+  background-color: #00c853;
+  color: #000;
+  padding: 13px 26px;
+  border-radius: 999px;
+  font-weight: bold;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+.hero-button:hover {
+  background-color: #00a844;
+  color: white;
+}
+
+/* HOME BACKGROUND GENERAL */
+
+.home-background-section {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.72), rgba(0, 0, 0, 0.75)),
+    url("/img/home-cancha.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  padding: 60px 0;
+}
+
+/* CARDS ESTILO VIDRIO */
+
+.glass-card {
+  background: rgba(10, 10, 10, 0.68);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  border-radius: 18px;
+  padding: 32px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+}
+
+.glass-card h2 {
+  margin-top: 0;
+  font-size: 2rem;
+}
+
+.glass-card p {
+  color: #e5e5e5;
+  line-height: 1.8;
+}
+
+/* SECCIONES */
+
+.section-header-light {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.section-header-light h2 {
+  font-size: 2.3rem;
+  margin-bottom: 10px;
+}
+
+.section-header-light p {
+  max-width: 750px;
+  margin: auto;
+  color: #eaeaea;
+}
+
+/* PRODUCTOS */
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.product-card {
+  background: #ffffff;
+  color: #111;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 30px rgba(0, 0, 0, 0.18);
+}
+
+.product-image-wrapper {
+  position: relative;
+  background: linear-gradient(180deg, #eef2f5, #e7ecf0);
+  padding: 26px 20px 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 280px;
+}
+
+.product-badge {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: #00c853;
+  color: white;
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 7px 14px;
+  border-radius: 999px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.14);
+  z-index: 3;
+}
+
+.product-image-frame {
+  width: 100%;
+  max-width: 300px;
+  min-height: 210px;
+  background: #ffffff;
+  border-radius: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 18px;
+  box-shadow:
+    inset 0 0 0 1px #f1f1f1,
+    0 8px 18px rgba(0, 0, 0, 0.06);
+}
+
+.product-image {
+  width: 100%;
+  max-width: 210px;
+  height: 210px;
+  object-fit: contain;
+  display: block;
+  filter: drop-shadow(0 6px 8px rgba(0, 0, 0, 0.08));
+}
+
+.product-card-content {
+  padding: 18px 20px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex-grow: 1;
+  border-top: 1px solid #f2f2f2;
+}
+
+.product-card-content h3 {
+  margin: 0;
+  font-size: 1.12rem;
+  line-height: 1.35;
+  min-height: 48px;
+}
+
+.product-country,
+.product-sizes {
+  margin: 0;
+  color: #444;
+  font-size: 0.95rem;
+}
+
+.product-price {
+  margin: 2px 0 4px;
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: #00a844;
+}
+
+.product-button {
+  display: inline-block;
+  margin-top: 10px;
+  align-self: flex-start;
+  background-color: #00c853;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 10px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.product-button:hover {
+  background-color: #009624;
+}
+
+/* BENEFICIOS */
+
+.benefits-list {
+  padding-left: 20px;
+  line-height: 1.9;
+}
+
+.benefits-list li {
+  margin-bottom: 5px;
+}
+
+/* GRID BENEFICIOS + CONTACTO */
+
+.info-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+/* PAGINAS CLARAS */
+
+.page-light {
+  background: #f5f5f5;
+  color: #111;
+  min-height: 100vh;
+}
+
+.catalog-section-light {
+  color: #111;
+}
+
+/* BANNERS DE PAGINAS */
+
+.page-banner {
+  min-height: 240px;
+  display: flex;
+  align-items: center;
+  background-size: cover;
+  background-position: center;
+}
+
+.catalog-banner {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.6)),
+    url("/img/banner-catalogo.jpg");
+}
+
+.nosotros-banner {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.6)),
+    url("/img/banner-nosotros.jpg");
+}
+
+.detalle-banner {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.6)),
+    url("/img/banner-catalogo.jpg");
+}
+
+.page-banner-content {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.page-banner-content h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+  color: #ffffff;
+  font-weight: 800;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+}
+
+.page-banner-content p {
+  color: #f3f3f3;
+  font-weight: 500;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+/* INTRO CATALOGO */
+
+.catalog-intro {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.catalog-intro p {
+  max-width: 760px;
+  margin: 0 auto;
+  color: #555;
+  line-height: 1.7;
+}
+
+/* FILTROS */
+
+.filtros {
+  text-align: center;
+  margin: 20px 0 30px;
+}
+
+.filtros button {
+  background: #00c853;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  margin: 5px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.filtros button:hover {
+  background: #009624;
+}
+
+/* NOSOTROS */
+
+.about-card {
+  background: white;
+  color: #111;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.18);
+  line-height: 1.8;
+}
+
+.contact-box {
+  margin-top: 30px;
+  padding: 20px;
+  background: #f3f3f3;
+  border-radius: 12px;
+}
+
+/* DETALLE PRODUCTO */
+
+.detalle-producto {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  background: white;
+  color: #111;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.16);
+}
+
+.detalle-imagen {
+  width: 100%;
+  height: 380px;
+  object-fit: contain;
+  border-radius: 18px;
+  background: #ffffff;
+  padding: 22px;
+  box-shadow:
+    inset 0 0 0 1px #f1f1f1,
+    0 8px 18px rgba(0, 0, 0, 0.06);
+}
+
+.detalle-info h2 {
+  margin-top: 0;
+  margin-bottom: 18px;
+  font-size: 2rem;
+}
+
+.detalle-info p {
+  margin: 12px 0;
+  line-height: 1.6;
+}
+
+.detalle-descripcion {
+  margin-top: 18px;
+  color: #444;
+}
+
+.pais-info {
+  margin-top: 24px;
+  padding: 20px;
+  background: #f4f4f4;
+  border-radius: 12px;
+}
+
+.pais-info h3 {
+  margin-top: 0;
+  margin-bottom: 14px;
+}
+
+.bandera {
+  width: 160px;
+  margin: 10px 0 16px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+/* FOOTER */
+
+.footer {
+  background-color: #000;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .detalle-producto {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-content h1 {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar-container {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .nav-links a {
+    margin: 6px 10px;
+  }
+
+  .products-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-banner-small {
+    min-height: 45vh;
+  }
+
+  .hero-content h1 {
+    font-size: 1.8rem;
+  }
+
+  .hero-content p {
+    font-size: 0.95rem;
+  }
+
+  .home-background-section {
+    background-attachment: scroll;
+  }
+
+  .product-image-wrapper {
+    min-height: 240px;
+    padding: 24px 16px 16px;
+  }
+
+  .product-image-frame {
+    max-width: 260px;
+    min-height: 190px;
+    padding: 14px;
+  }
+
+  .product-image {
+    max-width: 185px;
+    height: 185px;
+  }
+}
